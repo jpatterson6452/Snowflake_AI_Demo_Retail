@@ -1,16 +1,16 @@
 product_key,product_name,category_key,category_name,vertical
-1,Outreach Commit,3,Forecasting & Commit,B2B SaaS
-2,Outreach Kaia,2,AI Conversation Intelligence,B2B SaaS
-3,Outreach Pages,6,Outreach Pages & Content,B2B SaaS
-4,Outreach Commit,3,Forecasting & Commit,B2B SaaS
-5,Outreach Success Plans,5,Success Plans & Deal Rooms,B2B SaaS
-6,Outreach Success Plans,5,Success Plans & Deal Rooms,B2B SaaS
-7,Outreach Engage,1,Sales Execution Platform,B2B SaaS
-8,Outreach Success Plans,5,Success Plans & Deal Rooms,B2B SaaS
-9,Outreach Success Plans,5,Success Plans & Deal Rooms,B2B SaaS
-10,Outreach Commit,3,Forecasting & Commit,B2B SaaS
-11,Outreach Success Plans,5,Success Plans & Deal Rooms,B2B SaaS
-12,Outreach Commit,3,Forecasting & Commit,B2B SaaS
-13,Outreach Engage,1,Sales Execution Platform,B2B SaaS
-14,Outreach Deal Health & Signals,4,Pipeline Management,B2B SaaS
-15,Outreach Pipeline Manager,4,Pipeline Management,B2B SaaS
+1,OCIO Full Discretion,1,OCIO & Fiduciary Solutions,Institutional
+2,OCIO Advisory,1,OCIO & Fiduciary Solutions,Institutional
+3,Multi-Asset Core,2,Multi-Asset Solutions,Institutional
+4,Multi-Asset Income,2,Multi-Asset Solutions,Institutional
+5,Advisor Model Portfolios (Tax-Managed),3,Model Portfolios & Advisor Solutions,Advisor
+6,Advisor Model Portfolios (Core),3,Model Portfolios & Advisor Solutions,Advisor
+7,Transition Management,4,Trading & Transition Management,Institutional
+8,Execution Services,4,Trading & Transition Management,Institutional
+9,Tax-Managed U.S. Equity SMA,5,Tax-Managed Strategies & SMAs,Advisor
+10,Tax-Managed International Equity SMA,5,Tax-Managed Strategies & SMAs,Advisor
+11,Capital Markets Insights Pro,6,Capital Markets Insights & Tools,Cross-Segment
+12,Capital Markets Quarterly Outlook,6,Capital Markets Insights & Tools,Cross-Segment
+13,ESG Multi-Asset Solutions,2,Multi-Asset Solutions,Institutional
+14,Liquid Alternatives Multi-Strategy,2,Multi-Asset Solutions,Institutional
+15,Advisor Model Portfolios (Income),3,Model Portfolios & Advisor Solutions,Advisor
