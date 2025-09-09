@@ -4,7 +4,7 @@
     -- ========================================================================
     -- Snowflake AI Demo - Complete Setup Script
     -- This script creates the database, schema, tables, and loads all data
-    -- Repository: https://github.com/jpatterson6452/Snowflake_AI_Demo.git
+    -- Repository: https://github.com/jpatterson6452/Snowflake_AI_Demo_WAM.git
     -- ========================================================================
 
     
@@ -87,7 +87,7 @@ use role RUSSELL_INVESTMENTS_Intelligence_Demo;
     -- Create Git repository integration for the public demo repository
     CREATE OR REPLACE GIT REPOSITORY RUSSELL_INVESTMENTS_AI_DEMO_REPO
         API_INTEGRATION = git_api_integration
-        ORIGIN = 'https://github.com/jpatterson6452/Snowflake_AI_Demo.git';
+        ORIGIN = 'https://github.com/jpatterson6452/Snowflake_AI_Demo_WAM.git';
 
     -- Create internal stage for copied data files
     CREATE OR REPLACE STAGE RUSSELL_INVESTMENTS_DATA_STAGE
