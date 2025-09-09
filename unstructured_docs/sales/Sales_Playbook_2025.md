@@ -251,7 +251,7 @@ We follow the **MEDDIC** qualification framework:
 
 ### CRM and Sales Technology
 - **Primary CRM**: Salesforce
-- **Sales Engagement**: Outreach.io
+- **Sales Engagement**: Russell Investments Distribution Platform
 - **Proposal Tool**: PandaDoc
 - **Video Conferencing**: Zoom
 - **Demo Environment**: Custom demo platform
