@@ -1,4 +1,24 @@
 opportunity_id,sale_id,account_id,opportunity_name,stage_name,amount,probability,close_date,created_date,lead_source,type,campaign_id
+OPP90000001,2000001,ACC000030,OCIO Program - East,Closed Won,750000.00,100.0,2025-03-20,2025-01-15,LinkedIn ABM,New Customer,9000001
+OPP90000002,2000002,ACC000994,OCIO Advisory - North,Closed Won,420000.00,100.0,2025-03-28,2025-01-20,Webinar,Existing Customer - Upgrade,9000012
+OPP9000003,2000003,ACC000586,Multi-Asset Core - EMEA,Closed Won,310000.00,100.0,2025-04-10,2025-02-05,Search,New Customer,9000009
+OPP90000004,2000004,ACC000353,Model Portfolios - Advisors,Closed Won,180000.00,100.0,2025-03-12,2025-01-25,Email Nurture,New Customer,9000026
+OPP90000005,2000005,ACC000796,Transition Management Mandate,Closed Won,220000.00,100.0,2025-04-02,2025-02-10,Webinar,Existing Customer - Upgrade,9000015
+OPP90000006,2000006,ACC000335,Execution Services Retainer,Closed Won,150000.00,100.0,2025-03-25,2025-01-28,Partner Referral,Existing Customer - Replacement,9000016
+OPP90000007,2000019,ACC000928,Tax-Managed US Equity SMA,Closed Won,140000.00,100.0,2025-03-05,2025-01-22,LinkedIn ABM,New Customer,9000031
+OPP90000008,2000020,ACC000455,Tax-Managed Intl Equity SMA,Closed Won,135000.00,100.0,2025-03-18,2025-01-24,Search,New Customer,9000034
+OPP90000009,2000023,ACC000978,Capital Markets Insights Pro,Closed Won,95000.00,100.0,2025-03-08,2025-01-18,Content Syndication,Existing Customer - Upgrade,9000037
+OPP90000010,2000024,ACC000214,Capital Markets Quarterly Outlook,Closed Won,85000.00,100.0,2025-03-19,2025-01-20,Webinar,Existing Customer - Replacement,9000040
+OPP90000011,2000018,ACC000030,OCIO Full Discretion - US,Closed Won,680000.00,100.0,2025-04-15,2025-02-14,LinkedIn ABM,New Customer,9000010
+OPP90000012,2000011,ACC000994,Multi-Asset Income - EMEA,Closed Won,295000.00,100.0,2025-04-18,2025-02-22,Webinar,Existing Customer - Upgrade,9000021
+OPP90000013,2000017,ACC000586,ESG Multi-Asset Solutions,Closed Won,275000.00,100.0,2025-04-22,2025-02-25,Search,New Customer,9000022
+OPP90000014,2000014,ACC000353,Model Portfolios (Income),Closed Won,160000.00,100.0,2025-03-29,2025-02-12,Email Nurture,New Customer,9000032
+OPP90000015,2000010,ACC000796,OCIO Advisory - US,Closed Won,360000.00,100.0,2025-04-05,2025-02-20,Webinar,Existing Customer - Upgrade,9000004
+OPP90000016,2000006,ACC000335,Transition Mgmt - APAC,Closed Won,210000.00,100.0,2025-04-08,2025-03-01,Webinar,Existing Customer - Replacement,9000018
+OPP90000017,2000006,ACC000928,Execution Services - APAC,Closed Won,145000.00,100.0,2025-04-12,2025-03-03,Search,New Customer,9000015
+OPP90000018,2000022,ACC000455,Advisor Model Portfolios (Core),Closed Won,170000.00,100.0,2025-04-20,2025-02-24,Email Nurture,New Customer,9000029
+OPP90000019,2000021,ACC000978,Tax-Managed SMA Expansion,Closed Won,130000.00,100.0,2025-04-26,2025-02-28,LinkedIn ABM,Existing Customer - Upgrade,9000033
+OPP90000020,2000024,ACC000214,Capital Markets Package,Closed Won,125000.00,100.0,2025-04-28,2025-03-05,Content Syndication,Existing Customer - Replacement,9000038
 OPP00000001,1.0,ACC000030,Deal 1,Closed Won,69133.46,100.0,2023-01-05,2022-07-04,Other,New Customer,15862
 OPP00000002,2.0,ACC000994,Deal 2,Closed Won,63927.25,100.0,2023-02-24,2021-11-09,Phone Inquiry,Existing Customer - Upgrade,
 OPP00000003,3.0,ACC000586,Deal 3,Closed Won,78075.28,100.0,2024-10-04,2021-12-07,Phone Inquiry,New Customer,

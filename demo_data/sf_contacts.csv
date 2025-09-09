@@ -1,4 +1,14 @@
 contact_id,opportunity_id,account_id,first_name,last_name,email,phone,title,department,lead_source,campaign_no,created_date
+CON90000001,OPP90000001,ACC000030,Alex,Reed,alex.reed@enterprise.org,(206) 555-0100,CIO,Executive,LinkedIn ABM,9000001,2025-01-16
+CON90000002,OPP90000002,ACC000994,Sarah,Khan,sarah.khan@pensionfund.org,(212) 555-0111,Director,Investments,Webinar,9000012,2025-01-21
+CON90000003,OPP90000003,ACC000586,Diego,Santana,diego.santana@foundation.org,(415) 555-0122,Treasurer,Finance,Search,9000009,2025-02-07
+CON90000004,OPP90000004,ACC000353,Jamie,Nguyen,jamie.nguyen@advisors.com,(617) 555-0133,Principal,Advisory,Email Nurture,9000026,2025-01-26
+CON90000005,OPP90000005,ACC000796,Monica,Lee,monica.lee@insurer.com,(646) 555-0144,Head of Trading,Operations,Webinar,9000015,2025-02-11
+CON90000006,OPP90000006,ACC000335,Chris,Baker,chris.baker@assetmgr.com,(312) 555-0155,COO,Operations,Partner Referral,9000016,2025-01-29
+CON90000007,OPP90000007,ACC000928,Pat,Garcia,pat.garcia@wealthadvisors.com,(503) 555-0166,Portfolio Manager,Advisory,LinkedIn ABM,9000031,2025-01-23
+CON90000008,OPP90000008,ACC000455,Robin,Chen,robin.chen@wealthadvisors.com,(408) 555-0177,Analyst,Advisory,Search,9000034,2025-01-25
+CON90000009,OPP90000009,ACC000978,Ashley,Green,ashley.green@enterprise.org,(984) 555-0188,VP Strategy,Executive,Content Syndication,9000037,2025-01-19
+CON90000010,OPP90000010,ACC000214,Sam,Lopez,sam.lopez@enterprise.org,(469) 555-0199,Director,Finance,Webinar,9000040,2025-01-21
 CON00000001,OPP00000001,ACC000030,Linda,Wilson,linda.wilson417@corp.net,(686) 514-9517,Analyst,Operations,Phone Inquiry,14768.0,2021-10-29
 CON00000002,OPP00000002,ACC000994,Charles,Lopez,charles.lopez330@hotmail.com,(235) 264-9289,CTO,Operations,Partner Referral,6814.0,2021-11-09
 CON00000003,OPP00000003,ACC000586,Mark,Robinson,mark.robinson187@hotmail.com,(288) 524-6449,VP Sales,Operations,Phone Inquiry,,2021-12-07

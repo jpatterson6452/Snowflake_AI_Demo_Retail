@@ -1,4 +1,4 @@
-# Outreach Revenue Workflow Demo (Snowflake Intelligence)
+# Russell Investments Revenue Workflow Demo (Snowflake Intelligence)
 
 This project demonstrates the comprehensive Snowflake Intelligence capabilities including:
 - **Cortex Analyst** (Text-to-SQL via semantic views)
@@ -18,9 +18,9 @@ This project demonstrates the comprehensive Snowflake Intelligence capabilities 
    ```
 
 2. **What the script creates**:
-   - `OUTREACH_Intelligence_Demo` role and permissions
-   - `OUTREACH_INTELLIGENCE_WH` warehouse
-   - `OUTREACH_AI_DEMO.OUTREACH_DEMO_SCHEMA` database and schema
+   - `RUSSELL_INVESTMENTS_Intelligence_Demo` role and permissions
+   - `RUSSELL_INVESTMENTS_INTELLIGENCE_WH` warehouse
+   - `RUSSELL_INVESTMENTS_AI_DEMO.RUSSELL_INVESTMENTS_DEMO_SCHEMA` database and schema
    - Git repository integration
    - All dimension and fact tables with data
    - 4 semantic views for Cortex Analyst
@@ -45,8 +45,8 @@ This project demonstrates the comprehensive Snowflake Intelligence capabilities 
 - **Salesforce CRM Integration**: 3 Salesforce tables (Accounts, Opportunities, Contacts) with 62,000+ CRM records
 - **Automated Data Loading**: Git integration pulls data from GitHub repository
 - **Realistic Sample Data**: 210,000+ records across all business domains with complete customer journey
-- **Database**: `OUTREACH_AI_DEMO` with schema `OUTREACH_DEMO_SCHEMA`
-- **Warehouse**: `OUTREACH_INTELLIGENCE_WH` (XSMALL with auto-suspend/resume)
+- **Database**: `RUSSELL_INVESTMENTS_AI_DEMO` with schema `RUSSELL_INVESTMENTS_DEMO_SCHEMA`
+- **Warehouse**: `RUSSELL_INVESTMENTS_INTELLIGENCE_WH` (XSMALL with auto-suspend/resume)
 
 ### 2. Semantic Views (4 Business Domains)
 - **Finance Semantic View**: Financial transactions, accounts, departments, vendors
@@ -84,12 +84,12 @@ graph TD
     end
 
     subgraph "Git Integration Layer"
-        A[Git API Integration<br/>OUTREACH_AI_DEMO_REPO<br/>Automated file sync]
+        A[Git API Integration<br/>RUSSELL_INVESTMENTS_AI_DEMO_REPO<br/>Automated file sync]
     end
 
-    subgraph "Snowflake Database: OUTREACH_AI_DEMO.OUTREACH_DEMO_SCHEMA"
+    subgraph "Snowflake Database: RUSSELL_INVESTMENTS_AI_DEMO.RUSSELL_INVESTMENTS_DEMO_SCHEMA"
         subgraph "Raw Data Layer"
-            D[Internal Data Stage<br/>OUTREACH_DATA_STAGE]
+            D[Internal Data Stage<br/>RUSSELL_INVESTMENTS_DATA_STAGE]
             E[Parsed Content Table<br/>parsed_content]
         end
         
@@ -121,10 +121,10 @@ graph TD
     end
 
     subgraph "Cortex Search Services"
-        L[Outreach_finance_docs<br/>Finance documents & policies]
-        M[Outreach_sales_docs<br/>Sales playbooks & stories]
-        N[Outreach_marketing_docs<br/>Campaign strategies & reports]
-        O[Outreach_hr_docs<br/>Employee handbook & guidelines]
+        L[Russell_Investments_finance_docs<br/>Finance documents & policies]
+        M[Russell_Investments_sales_docs<br/>Sales playbooks & stories]
+        N[Russell_Investments_marketing_docs<br/>Campaign strategies & reports]
+        O[Russell_Investments_hr_docs<br/>Employee handbook & guidelines]
     end
 
     subgraph "Web Scraping Layer"
@@ -132,7 +132,7 @@ graph TD
     end
 
     subgraph "AI Layer"
-        P[Snowflake Intelligence Agent<br/>Outreach_Revenue_Workflow_Agent<br/>Multi-tool orchestration]
+        P[Snowflake Intelligence Agent<br/>Russell_Investments_Revenue_Workflow_Agent<br/>Multi-tool orchestration]
     end
 
     subgraph "User Interface"

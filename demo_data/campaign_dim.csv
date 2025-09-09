@@ -1,101 +1,101 @@
 campaign_key,campaign_name,objective
-1,Outreach Sales Execution Summit,Lead Gen
-2,Kaia AI Launch Webinar,Product Launch
-3,Commit Forecasting Tour,Awareness
-4,Pipeline Health Deep Dive Series,Engagement
-5,Success Plans Deal Rooms Launch,Product Launch
-6,Outbound Mastery Webinar,Lead Gen
-7,Revenue Everywhere Roadshow,Branding
-8,LinkedIn Paid ABM - Enterprise,Lead Gen
-9,LinkedIn Paid ABM - Mid-Market,Lead Gen
-10,Search - Sales Engagement Keywords,Lead Gen
-11,Partner Co-Marketing: Salesforce,Lead Gen
-12,Partner Co-Marketing: Snowflake,Lead Gen
-13,Dreamforce 2025,Branding
-14,SaaStr Annual 2025,Branding
-15,Outreach Pages Launch,Product Launch
-16,Deal Signals & Health Launch,Product Launch
-17,Outbound Sequences Best Practices,Engagement
-18,RevOps Summit 2025,Branding
-19,Industry ABM - B2B SaaS,Lead Gen
-20,Industry ABM - FinServ,Lead Gen
-21,Industry ABM - Manufacturing,Lead Gen
-22,Customer Webinar: Success Plans,Retention
-23,AE Enablement Series,Engagement
-24,SDR Enablement Series,Engagement
-25,CSM Success Plans Series,Engagement
-26,Content Syndication - Outreach Guides,Awareness
-27,Content Syndication - Sales Execution,Awareness
-28,Email Sequences - Enterprise,Lead Gen
-29,Email Sequences - Mid-Market,Lead Gen
-30,Email Sequences - SMB,Lead Gen
-31,Live Event - NYC,Branding
-32,Live Event - SF,Branding
-33,Live Event - London,Branding
-34,Webinar - Pipeline Management,Engagement
-35,Webinar - Kaia in Action,Engagement
-36,Webinar - Commit Forecasting,Engagement
-37,Webinar - Success Plans,Engagement
-38,Webinar - Outreach Pages,Engagement
-39,Webinar - Deal Health & Signals,Engagement
-40,Outreach Blog Series,Awareness
-41,Outreach Customer Stories,Awareness
-42,Outreach Product Updates,Awareness
-43,Search - Kaia Keywords,Lead Gen
-44,Search - Pipeline Keywords,Lead Gen
-45,Search - Forecasting Keywords,Lead Gen
-46,Search - Sales Execution Keywords,Lead Gen
-47,Content Syndication - Guides,Awareness
-48,Partner Co-Marketing: AWS,Lead Gen
-49,Partner Co-Marketing: Google,Lead Gen
-50,Partner Co-Marketing: Microsoft,Lead Gen
-51,Analyst Relations - Reports,Awareness
-52,Outbound Masterclass,Engagement
-53,Revenue Summit Workshop,Engagement
-54,Field Marketing Dinners,Engagement
-55,Customer Advisory Board,Retention
-56,Customer NPS Program,Retention
-57,Onboarding Sequences,Retention
-58,Expansion Sequences,Upsell
-59,Renewal Sequences,Retention
-60,Win-Back Sequences,Upsell
-61,Demand Gen - Mid Funnel Nurture,Engagement
-62,Demand Gen - Top Funnel Nurture,Awareness
-63,Demand Gen - Bottom Funnel Nurture,Engagement
-64,ABM - Tech Vertical,Lead Gen
-65,ABM - Healthcare Vertical,Lead Gen
-66,ABM - Financial Services Vertical,Lead Gen
-67,ABM - Manufacturing Vertical,Lead Gen
-68,ABM - Public Sector Vertical,Lead Gen
-69,ABM - Retail Vertical,Lead Gen
-70,ABM - Media & Telco Vertical,Lead Gen
-71,Outreach Platform Launch,Product Launch
-72,Outreach Sales Execution Platform,Awareness
-73,Outreach Community Events,Branding
-74,Sales Execution Bootcamp,Engagement
-75,Outbound Excellence Series,Engagement
-76,Outbound Coaching Clinic,Engagement
-77,Kaia Best Practices,Engagement
-78,Commit Methodology Training,Engagement
-79,Pipeline Hygiene Drive,Engagement
-80,Deal Risk Reduction Series,Engagement
-81,Revenue Efficiency Series,Engagement
-82,Forecast Accuracy Improvements,Engagement
-83,AI in Sales Execution Webinar,Engagement
-84,AI for SDRs Workshop,Engagement
-85,AI for AEs Workshop,Engagement
-86,AI for RevOps Workshop,Engagement
-87,Sales Execution Maturity Model,Awareness
-88,Sales Execution Benchmark Report,Awareness
-89,Outbound Benchmark Report,Awareness
-90,State of Sales Execution Report,Awareness
-91,Outreach Pages Showcase,Awareness
-92,Success Plans Showcase,Awareness
-93,Deal Health Showcase,Awareness
-94,Commit Forecasting Showcase,Awareness
-95,Signals Showcase,Awareness
-96,Outreach Platform Showcase,Awareness
-97,Customer Webinar: Sales Execution,Retention
-98,Customer Webinar: Kaia,Retention
-99,Customer Webinar: Commit,Retention
-100,Customer Webinar: Pages,Retention
+1,Russell Investments Institutional Summit,Lead Gen
+2,OCIO Solutions Launch Webinar,Product Launch
+3,Capital Markets Quarterly Outlook Series,Awareness
+4,OCIO & Fiduciary Deep Dive Series,Engagement
+5,Model Portfolios (Tax-Managed) Launch,Product Launch
+6,Multi-Asset Solutions Masterclass,Lead Gen
+7,Global Markets Roadshow (NYC/London/Singapore),Branding
+8,LinkedIn ABM - OCIO (Institutional),Lead Gen
+9,LinkedIn ABM - Advisor Model Portfolios,Lead Gen
+10,Search - OCIO & Fiduciary Keywords,Lead Gen
+11,Partner Co-Marketing: Custodians & Platforms,Lead Gen
+12,Partner Co-Marketing: Snowflake (Data & Insights),Lead Gen
+13,Pensions & Investments Conference,Branding
+14,Money Management Institute Annual,Branding
+15,Advisor Model Portfolios Launch,Product Launch
+16,Transition Management Solutions Launch,Product Launch
+17,Best Practices for Investment Committees,Engagement
+18,Institutional Investment Summit 2025,Branding
+19,ABM - Public Pensions,Lead Gen
+20,ABM - Endowments & Foundations,Lead Gen
+21,ABM - Corporate DB Plans,Lead Gen
+22,Client Webinar: Tax-Managed SMA Strategies,Retention
+23,Sales Enablement: OCIO Value Framework,Engagement
+24,Sales Enablement: Advisor Portfolio Positioning,Engagement
+25,Client Success: OCIO Case Studies,Engagement
+26,Content Syndication - Capital Markets Insights,Awareness
+27,Content Syndication - Multi-Asset Research,Awareness
+28,Email Nurture - Institutional Committees,Lead Gen
+29,Email Nurture - Advisors (Model Portfolios),Lead Gen
+30,Email Nurture - Intermediaries,Lead Gen
+31,Institutional Roundtable - NYC,Branding
+32,Institutional Roundtable - SF,Branding
+33,Institutional Roundtable - London,Branding
+34,Webinar - Transition Management Use Cases,Engagement
+35,Webinar - OCIO Operating Model,Engagement
+36,Webinar - Multi-Asset Portfolio Construction,Engagement
+37,Webinar - Tax-Managed Strategies,Engagement
+38,Webinar - Capital Markets Outlook,Engagement
+39,Webinar - Trading & Execution Innovation,Engagement
+40,Russell Insights Blog Series,Awareness
+41,Russell Client Success Stories,Awareness
+42,Russell Product Updates,Awareness
+43,Search - Model Portfolio Keywords,Lead Gen
+44,Search - OCIO Keywords,Lead Gen
+45,Search - Transition Management Keywords,Lead Gen
+46,Search - Multi-Asset Keywords,Lead Gen
+47,Content Syndication - Research Guides,Awareness
+48,Partner Co-Marketing: AWS (Data),Lead Gen
+49,Partner Co-Marketing: Google (Analytics),Lead Gen
+50,Partner Co-Marketing: Microsoft (Azure),Lead Gen
+51,Analyst Relations - OCIO & Multi-Asset Reports,Awareness
+52,OCIO Masterclass,Engagement
+53,Institutional Workshop Series,Engagement
+54,Executive Dinners (CIO Roundtables),Engagement
+55,Client Advisory Board,Retention
+56,Client NPS Program,Retention
+57,Onboarding Nurtures (Institutional),Retention
+58,Expansion Nurtures (Cross-Sell),Upsell
+59,Renewal Nurtures (Retention),Retention
+60,Win-Back Nurtures (Reactivation),Upsell
+61,Nurture - Mid Funnel Institutional,Engagement
+62,Nurture - Top Funnel Institutional,Awareness
+63,Nurture - Bottom Funnel Institutional,Engagement
+64,ABM - OCIO,Lead Gen
+65,ABM - Advisors,Lead Gen
+66,ABM - Financial Intermediaries,Lead Gen
+67,ABM - Consultants,Lead Gen
+68,ABM - Insurance General Accounts,Lead Gen
+69,ABM - Global Sovereigns,Lead Gen
+70,ABM - Wealth Platforms,Lead Gen
+71,Russell Investments Platform Overview,Product Launch
+72,Russell Investments Brand & Solutions,Awareness
+73,Russell Investments Community Events,Branding
+74,Institutional Sales Bootcamp,Engagement
+75,Advisor Excellence Series,Engagement
+76,Consultant Engagement Clinic,Engagement
+77,OCIO Best Practices,Engagement
+78,Investment Committee Training,Engagement
+79,Portfolio Risk Reduction Series,Engagement
+80,Operational Efficiency Series,Engagement
+81,Forecast & Scenario Planning,Engagement
+82,AI in Investment Management Webinar,Engagement
+83,AI for Distribution Teams Workshop,Engagement
+84,AI for Advisors Workshop,Engagement
+85,AI for Operations Workshop,Engagement
+86,Institutional Maturity Model,Awareness
+87,OCIO Benchmark Report,Awareness
+88,Institutional Benchmark Report,Awareness
+89,State of Institutional Investing,Awareness
+90,Solutions Showcase: Model Portfolios,Awareness
+91,Solutions Showcase: Tax-Managed SMAs,Awareness
+92,Solutions Showcase: Transition Management,Awareness
+93,Solutions Showcase: OCIO,Awareness
+94,Solutions Showcase: Multi-Asset,Awareness
+95,Solutions Showcase: Execution Services,Awareness
+96,Russell Platform Showcase,Awareness
+97,Client Webinar: OCIO,Retention
+98,Client Webinar: Capital Markets,Retention
+99,Client Webinar: Multi-Asset,Retention
+100,Client Webinar: Advisor Solutions,Retention
