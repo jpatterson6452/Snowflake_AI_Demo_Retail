@@ -1,17 +1,16 @@
-
 product_key,product_name,category_key,category_name,vertical
-1,OCIO Full Discretion,1,OCIO & Fiduciary Solutions,Institutional
-2,OCIO Advisory,1,OCIO & Fiduciary Solutions,Institutional
-3,Multi-Asset Core,2,Multi-Asset Solutions,Institutional
-4,Multi-Asset Income,2,Multi-Asset Solutions,Institutional
-5,Advisor Model Portfolios (Tax-Managed),3,Model Portfolios & Advisor Solutions,Advisor
-6,Advisor Model Portfolios (Core),3,Model Portfolios & Advisor Solutions,Advisor
-7,Transition Management,4,Trading & Transition Management,Institutional
-8,Execution Services,4,Trading & Transition Management,Institutional
-9,Tax-Managed U.S. Equity SMA,5,Tax-Managed Strategies & SMAs,Advisor
-10,Tax-Managed International Equity SMA,5,Tax-Managed Strategies & SMAs,Advisor
-11,Capital Markets Insights Pro,6,Capital Markets Insights & Tools,Cross-Segment
-12,Capital Markets Quarterly Outlook,6,Capital Markets Insights & Tools,Cross-Segment
-13,ESG Multi-Asset Solutions,2,Multi-Asset Solutions,Institutional
-14,Liquid Alternatives Multi-Strategy,2,Multi-Asset Solutions,Institutional
-15,Advisor Model Portfolios (Income),3,Model Portfolios & Advisor Solutions,Advisor
+1,REI Co-op Half Dome SL 2+ Tent,1,Camping & Tents,Outdoor
+2,REI Co-op Magma 15 Sleeping Bag,2,Sleeping Bags & Pads,Outdoor
+3,Osprey Atmos AG 65 Backpack,3,Backpacks & Bags,Outdoor
+4,Salomon X Ultra 4 Mid GTX Boots,4,Footwear & Hiking Boots,Outdoor
+5,Patagonia Nano Puff Jacket,5,Apparel & Outerwear,Outdoor
+6,Black Diamond Camalot C4 Cam,6,Climbing & Mountaineering,Outdoor
+7,Co-op Cycles DRT 1.2 Mountain Bike,7,Cycling & Bike Gear,Outdoor
+8,Oru Inlet Folding Kayak,8,Paddling & Water Sports,Outdoor
+9,Smith Vantage MIPS Snow Helmet,9,Snow Sports,Outdoor
+10,Jetboil Flash Cooking System,10,Camp Kitchen & Food,Outdoor
+11,Garmin inReach Mini 2,11,Navigation & Electronics,Outdoor
+12,Garmin Forerunner 265 GPS Watch,12,Fitness & Training,Outdoor
+13,REI Co-op Wonderland 6 Tent,1,Camping & Tents,Outdoor
+14,REI Co-op Rainier Rain Jacket,5,Apparel & Outerwear,Outdoor
+15,Petzl GriGri Belay Device,6,Climbing & Mountaineering,Outdoor

@@ -1,5 +1,5 @@
 # Complete Document Inventory
-**Russell Investments - Unstructured Document Collection**
+**Retail (REI Co-op) - Unstructured Document Collection**
 
 ## Summary Statistics
 - **Total Documents**: 56 files
@@ -10,7 +10,7 @@
 
 ## Complete File Listing
 
-### Finance Department (32 files) — Russell Investments context
+### Finance Department (32 files) — Retail/REI context
 
 #### Core Documents (12 files)
 1. `Q4_2024_Financial_Report.md` - Markdown source
@@ -45,7 +45,7 @@
 13. `Marketing_Dynamics_Inc_Amendment_1.docx` - Campaign scope expansion
 14. `Marketing_Dynamics_Inc_Amendment_1.pdf` - Campaign scope expansion (converted)
 
-### Institutional & Intermediary Sales (8 files)
+### Retail Sales (8 files)
 1. `Sales_Playbook_2025.md` - Markdown source
 2. `Sales_Playbook_2025.docx` - Word document
 3. `Sales_Playbook_2025.pdf` - PDF document
@@ -55,7 +55,7 @@
 7. `Sales_Performance_Q4_2024.pptx` - PowerPoint presentation
 8. `Sales_Performance_Q4_2024.pdf` - PDF presentation
 
-### Marketing Department (8 files) — Institutional & Advisor campaigns
+### Marketing Department (8 files) — REI Co-op campaigns
 1. `2025_Marketing_Strategy.md` - Markdown source
 2. `2025_Marketing_Strategy.docx` - Word document
 3. `2025_Marketing_Strategy.pdf` - PDF document
@@ -65,7 +65,7 @@
 7. `Marketing_Strategy_2025.pptx` - PowerPoint presentation
 8. `Marketing_Strategy_2025.pdf` - PDF presentation
 
-### HR Department (8 files) — Russell Investments
+### HR Department (8 files) — Retail/REI
 1. `Employee_Handbook_2025.md` - Markdown source
 2. `Employee_Handbook_2025.docx` - Word document
 3. `Employee_Handbook_2025.pdf` - PDF document

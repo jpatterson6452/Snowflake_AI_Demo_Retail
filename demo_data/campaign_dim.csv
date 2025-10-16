@@ -1,101 +1,51 @@
 campaign_key,campaign_name,objective
-1,Russell Investments Institutional Summit,Lead Gen
-2,OCIO Solutions Launch Webinar,Product Launch
-3,Capital Markets Quarterly Outlook Series,Awareness
-4,OCIO & Fiduciary Deep Dive Series,Engagement
-5,Model Portfolios (Tax-Managed) Launch,Product Launch
-6,Multi-Asset Solutions Masterclass,Lead Gen
-7,Global Markets Roadshow (NYC/London/Singapore),Branding
-8,LinkedIn ABM - OCIO (Institutional),Lead Gen
-9,LinkedIn ABM - Advisor Model Portfolios,Lead Gen
-10,Search - OCIO & Fiduciary Keywords,Lead Gen
-11,Partner Co-Marketing: Custodians & Platforms,Lead Gen
-12,Partner Co-Marketing: Snowflake (Data & Insights),Lead Gen
-13,Pensions & Investments Conference,Branding
-14,Money Management Institute Annual,Branding
-15,Advisor Model Portfolios Launch,Product Launch
-16,Transition Management Solutions Launch,Product Launch
-17,Best Practices for Investment Committees,Engagement
-18,Institutional Investment Summit 2025,Branding
-19,ABM - Public Pensions,Lead Gen
-20,ABM - Endowments & Foundations,Lead Gen
-21,ABM - Corporate DB Plans,Lead Gen
-22,Client Webinar: Tax-Managed SMA Strategies,Retention
-23,Sales Enablement: OCIO Value Framework,Engagement
-24,Sales Enablement: Advisor Portfolio Positioning,Engagement
-25,Client Success: OCIO Case Studies,Engagement
-26,Content Syndication - Capital Markets Insights,Awareness
-27,Content Syndication - Multi-Asset Research,Awareness
-28,Email Nurture - Institutional Committees,Lead Gen
-29,Email Nurture - Advisors (Model Portfolios),Lead Gen
-30,Email Nurture - Intermediaries,Lead Gen
-31,Institutional Roundtable - NYC,Branding
-32,Institutional Roundtable - SF,Branding
-33,Institutional Roundtable - London,Branding
-34,Webinar - Transition Management Use Cases,Engagement
-35,Webinar - OCIO Operating Model,Engagement
-36,Webinar - Multi-Asset Portfolio Construction,Engagement
-37,Webinar - Tax-Managed Strategies,Engagement
-38,Webinar - Capital Markets Outlook,Engagement
-39,Webinar - Trading & Execution Innovation,Engagement
-40,Russell Insights Blog Series,Awareness
-41,Russell Client Success Stories,Awareness
-42,Russell Product Updates,Awareness
-43,Search - Model Portfolio Keywords,Lead Gen
-44,Search - OCIO Keywords,Lead Gen
-45,Search - Transition Management Keywords,Lead Gen
-46,Search - Multi-Asset Keywords,Lead Gen
-47,Content Syndication - Research Guides,Awareness
-48,Partner Co-Marketing: AWS (Data),Lead Gen
-49,Partner Co-Marketing: Google (Analytics),Lead Gen
-50,Partner Co-Marketing: Microsoft (Azure),Lead Gen
-51,Analyst Relations - OCIO & Multi-Asset Reports,Awareness
-52,OCIO Masterclass,Engagement
-53,Institutional Workshop Series,Engagement
-54,Executive Dinners (CIO Roundtables),Engagement
-55,Client Advisory Board,Retention
-56,Client NPS Program,Retention
-57,Onboarding Nurtures (Institutional),Retention
-58,Expansion Nurtures (Cross-Sell),Upsell
-59,Renewal Nurtures (Retention),Retention
-60,Win-Back Nurtures (Reactivation),Upsell
-61,Nurture - Mid Funnel Institutional,Engagement
-62,Nurture - Top Funnel Institutional,Awareness
-63,Nurture - Bottom Funnel Institutional,Engagement
-64,ABM - OCIO,Lead Gen
-65,ABM - Advisors,Lead Gen
-66,ABM - Financial Intermediaries,Lead Gen
-67,ABM - Consultants,Lead Gen
-68,ABM - Insurance General Accounts,Lead Gen
-69,ABM - Global Sovereigns,Lead Gen
-70,ABM - Wealth Platforms,Lead Gen
-71,Russell Investments Platform Overview,Product Launch
-72,Russell Investments Brand & Solutions,Awareness
-73,Russell Investments Community Events,Branding
-74,Institutional Sales Bootcamp,Engagement
-75,Advisor Excellence Series,Engagement
-76,Consultant Engagement Clinic,Engagement
-77,OCIO Best Practices,Engagement
-78,Investment Committee Training,Engagement
-79,Portfolio Risk Reduction Series,Engagement
-80,Operational Efficiency Series,Engagement
-81,Forecast & Scenario Planning,Engagement
-82,AI in Investment Management Webinar,Engagement
-83,AI for Distribution Teams Workshop,Engagement
-84,AI for Advisors Workshop,Engagement
-85,AI for Operations Workshop,Engagement
-86,Institutional Maturity Model,Awareness
-87,OCIO Benchmark Report,Awareness
-88,Institutional Benchmark Report,Awareness
-89,State of Institutional Investing,Awareness
-90,Solutions Showcase: Model Portfolios,Awareness
-91,Solutions Showcase: Tax-Managed SMAs,Awareness
-92,Solutions Showcase: Transition Management,Awareness
-93,Solutions Showcase: OCIO,Awareness
-94,Solutions Showcase: Multi-Asset,Awareness
-95,Solutions Showcase: Execution Services,Awareness
-96,Russell Platform Showcase,Awareness
-97,Client Webinar: OCIO,Retention
-98,Client Webinar: Capital Markets,Retention
-99,Client Webinar: Multi-Asset,Retention
-100,Client Webinar: Advisor Solutions,Retention
+1,Co-op Member Week Spring 2025,Revenue
+2,Anniversary Sale 2025,Revenue
+3,Gear Up & Get Out (Spring Hiking),Awareness
+4,Camp & Hike Season Kickoff,Engagement
+5,Member Exclusive: 20% Off One Full-Price Item,Revenue
+6,Garage Sale (Store Events),Revenue
+7,Expert Advice Content Series (Backpacking 101),Awareness
+8,Instagram UGC: #OptOutside,Engagement
+9,Search - Camping Tents & Sleeping Bags,Lead Gen
+10,Search - Hiking Boots & Trail Shoes,Lead Gen
+11,Brand Partnership: Patagonia Worn Wear,Branding
+12,Brand Partnership: The North Face Summit Series,Branding
+13,National Parks Week Activation,Branding
+14,Co-op Campfire Workshops (Stores),Engagement
+15,New Product Launch: REI Co-op Wonderland 6 Tent,Product Launch
+16,New Product Launch: Co-op Cycles DRT,Product Launch
+17,Member Dividends Reminder,Retention
+18,Snow Season Prep (Ski & Snowboard),Awareness
+19,Climbing Season Kickoff,Engagement
+20,Kayak & SUP Demo Days,Engagement
+21,Email Nurture: Hiking Essentials,Lead Gen
+22,Email Nurture: Car Camping Checklist,Lead Gen
+23,Email Nurture: Backpacking Meal Plans,Lead Gen
+24,Win-Back: Lapsed Members Reactivation,Upsell
+25,Member-Only Outlet Event,Revenue
+26,Black Friday/Cyber Week 2025,Revenue
+27,Holiday Gift Guide 2025,Awareness
+28,Summer Bike Tune-Up Clinics,Engagement
+29,Trail Cleanup Volunteer Events,Branding
+30,Store Classes: Navigation with Map & Compass,Engagement
+31,Store Events: Member Workshops,Engagement
+32,Store Events: Local Trail Meetups,Branding
+33,Store Events: Gear Demos,Engagement
+34,Spring Tent Event,Revenue
+35,Memorial Day Weekend Sale,Revenue
+36,Webinars: Backpacking & Navigation,Engagement
+37,Fourth of July Adventure Deals,Revenue
+38,Content Series: Trail Conditions & Trip Reports,Awareness
+39,Back-to-School Outdoor Essentials,Awareness
+40,Fall Foliage Hiking Push,Awareness
+41,Winter Clearance Event,Revenue
+42,Member Referral Bonus,Lead Gen
+43,Co-op Member Appreciation Day,Branding
+44,Earth Day Sustainability Spotlight,Branding
+45,National Trails Day Activation,Branding
+46,Women’s Adventure Month,Engagement
+47,REI Adventures Travel Spotlight,Awareness
+48,Used Gear Swap (Store Event),Engagement
+49,Store Grand Opening Campaign,Branding
+50,Local Store Anniversary Celebration,Branding

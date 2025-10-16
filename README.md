@@ -1,4 +1,4 @@
-# Russell Investments Revenue Workflow Demo (Snowflake Intelligence)
+# Retail Revenue Workflow Demo (Snowflake Intelligence)
 
 This project demonstrates the comprehensive Snowflake Intelligence capabilities including:
 - **Cortex Analyst** (Text-to-SQL via semantic views)
@@ -18,9 +18,9 @@ This project demonstrates the comprehensive Snowflake Intelligence capabilities 
    ```
 
 2. **What the script creates**:
-   - `RUSSELL_INVESTMENTS_Intelligence_Demo` role and permissions
-   - `RUSSELL_INVESTMENTS_INTELLIGENCE_WH` warehouse
-   - `RUSSELL_INVESTMENTS_AI_DEMO.RUSSELL_INVESTMENTS_DEMO_SCHEMA` database and schema
+   - `RETAIL_Intelligence_Demo` role and permissions
+   - `RETAIL_INTELLIGENCE_WH` warehouse
+   - `RETAIL_AI_DEMO.RETAIL_DEMO_SCHEMA` database and schema
    - Git repository integration
    - All dimension and fact tables with data
    - 4 semantic views for Cortex Analyst
@@ -45,8 +45,8 @@ This project demonstrates the comprehensive Snowflake Intelligence capabilities 
 - **Salesforce CRM Integration**: 3 Salesforce tables (Accounts, Opportunities, Contacts) with 62,000+ CRM records
 - **Automated Data Loading**: Git integration pulls data from GitHub repository
 - **Realistic Sample Data**: 210,000+ records across all business domains with complete customer journey
-- **Database**: `RUSSELL_INVESTMENTS_AI_DEMO` with schema `RUSSELL_INVESTMENTS_DEMO_SCHEMA`
-- **Warehouse**: `RUSSELL_INVESTMENTS_INTELLIGENCE_WH` (XSMALL with auto-suspend/resume)
+- **Database**: `RETAIL_AI_DEMO` with schema `RETAIL_DEMO_SCHEMA`
+- **Warehouse**: `RETAIL_INTELLIGENCE_WH` (XSMALL with auto-suspend/resume)
 
 ### 2. Semantic Views (4 Business Domains)
 - **Finance Semantic View**: Financial transactions, accounts, departments, vendors
@@ -68,7 +68,7 @@ This project demonstrates the comprehensive Snowflake Intelligence capabilities 
 - **Visualization Support**: Generates charts and visualizations for data insights
 
 ### 5. GitHub Integration
-- **Repository**: `https://github.com/jpatterson6452/Snowflake_AI_Demo.git`
+- **Repository**: `https://github.com/jpatterson6452/Snowflake_AI_Demo_Retail.git`
 - **Automated Sync**: Pulls demo data and unstructured documents
 - **File Processing**: Parses PDF documents using Cortex Parse for search indexing
 
@@ -84,12 +84,12 @@ graph TD
     end
 
     subgraph "Git Integration Layer"
-        A[Git API Integration<br/>RUSSELL_INVESTMENTS_AI_DEMO_REPO<br/>Automated file sync]
+        A[Git API Integration<br/>RETAIL_AI_DEMO_REPO<br/>Automated file sync]
     end
 
-    subgraph "Snowflake Database: RUSSELL_INVESTMENTS_AI_DEMO.RUSSELL_INVESTMENTS_DEMO_SCHEMA"
+    subgraph "Snowflake Database: RETAIL_AI_DEMO.RETAIL_DEMO_SCHEMA"
         subgraph "Raw Data Layer"
-            D[Internal Data Stage<br/>RUSSELL_INVESTMENTS_DATA_STAGE]
+            D[Internal Data Stage<br/>RETAIL_DATA_STAGE]
             E[Parsed Content Table<br/>parsed_content]
         end
         
@@ -121,10 +121,10 @@ graph TD
     end
 
     subgraph "Cortex Search Services"
-        L[Russell_Investments_finance_docs<br/>Finance documents & policies]
-        M[Russell_Investments_sales_docs<br/>Sales playbooks & stories]
-        N[Russell_Investments_marketing_docs<br/>Campaign strategies & reports]
-        O[Russell_Investments_hr_docs<br/>Employee handbook & guidelines]
+        L[Retail_finance_docs<br/>Finance documents & policies]
+        M[Retail_sales_docs<br/>Sales playbooks & stories]
+        N[Retail_marketing_docs<br/>Campaign strategies & reports]
+        O[Retail_hr_docs<br/>Employee handbook & guidelines]
     end
 
     subgraph "Web Scraping Layer"
@@ -132,7 +132,7 @@ graph TD
     end
 
     subgraph "AI Layer"
-        P[Snowflake Intelligence Agent<br/>Russell_Investments_Revenue_Workflow_Agent<br/>Multi-tool orchestration]
+        P[Snowflake Intelligence Agent<br/>Retail_Revenue_Workflow_Agent<br/>Multi-tool orchestration]
     end
 
     subgraph "User Interface"

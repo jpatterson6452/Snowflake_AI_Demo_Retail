@@ -1,4 +1,4 @@
-# Russell Investments Unstructured Documents for Snowflake AI Demo
+# Retail (REI Co-op) Unstructured Documents for Snowflake AI Demo
 
 This directory contains comprehensive business documents across multiple formats to demonstrate Snowflake Cortex Search capabilities for document embedding, indexing, and intelligent retrieval.
 
@@ -13,7 +13,7 @@ This directory contains comprehensive business documents across multiple formats
 
 ## Business Unit Organization
 
-### 📊 Finance Department (28 files) — Russell Investments context
+### 📊 Finance Department (28 files) — Retail/REI context
 **Documents:**
 - `Q4_2024_Financial_Report.md/docx/pdf` - Comprehensive quarterly financial analysis
 - `Expense_Policy_2025.md/docx/pdf` - Corporate expense guidelines and procedures
@@ -37,7 +37,7 @@ This directory contains comprehensive business documents across multiple formats
 - Budget vs. actual performance metrics
 - Risk management and compliance reporting
 
-### 🎯 Institutional & Intermediary Sales (8 files)
+### 🎯 Retail Sales (8 files)
 **Documents:**
 - `Sales_Playbook_2025.md/docx/pdf` - Complete sales methodology and processes
 - `Customer_Success_Stories.md/docx/pdf` - Case studies and customer wins
@@ -50,7 +50,7 @@ This directory contains comprehensive business documents across multiple formats
 - Performance metrics and KPIs
 - Real customer success stories with named sales reps
 
-### 📈 Marketing Department (8 files) — Institutional & Advisor campaigns
+### 📈 Marketing Department (8 files) — REI Co-op campaigns
 **Documents:**
 - `2025_Marketing_Strategy.md/docx/pdf` - Annual marketing strategy and campaign plans
 - `Campaign_Performance_Report.md/docx/pdf` - Q4 campaign results and ROI analysis
@@ -63,7 +63,7 @@ This directory contains comprehensive business documents across multiple formats
 - Account-based marketing (ABM) programs
 - Event marketing and trade show performance
 
-### 👥 HR Department (8 files) — Russell Investments
+### 👥 HR Department (8 files) — Retail/REI
 **Documents:**
 - `Employee_Handbook_2025.md/docx/pdf` - Comprehensive employee policies and benefits
 - `Performance_Review_Guidelines.md/docx/pdf` - Performance management processes
